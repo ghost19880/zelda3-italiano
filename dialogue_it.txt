@@ -41,12 +41,12 @@
 41: [Window 02][Speed 03][Name]! Aiuto! I[2]s-soldati del castello, al[3]Santuario[...] AAAAAH![Waitkey][Scroll][...] [...] [...]
 42: Superato questo canale, il[2]Santuario sarà vicino[...][3]Andiamo con prudenza.
 43: Oltre questa porta c'è il[2]Santuario. Tira la leva di[3]questa stanza.
-44: Oh, sei tu, [Name]. Cosa[2]posso fare per te?[3]L'anziano? Ah, se n'è[Waitkey][Scroll]andato di casa da quando[Scroll]il sacerdote ha cominciato[Scroll]a raccogliere sacrifici[...][Waitkey][Scroll][...]   [...]   [...][Scroll]Cosa? La Spada Suprema, dici?[Scroll]I dettagli li ho dimenticati,[Waitkey][Scroll]ma[...]
+44: Oh, [Name] caro! Che vuoi[2]da questa vecchia nonna?[3]L'anziano? Ah, se n'è[Waitkey][Scroll]andato di casa da quando[Scroll]il sacerdote ha cominciato[Scroll]a raccogliere sacrifici[...][Waitkey][Scroll][...]   [...]   [...][Scroll]Cosa? La Spada Suprema, dici?[Scroll]I dettagli li ho dimenticati,[Waitkey][Scroll]ma[...]
 45: Molto, molto tempo fa, in[2]questa terra prosperava un[3]popolo chiamato Hylia[...][Waitkey][Scroll]Si dice che in questo regno[Scroll]siano nascosti alcuni tesori[Scroll]lasciati da quel popolo[...][Waitkey][Scroll]Tra questi c'è la Spada[Scroll]Suprema, una spada forgiata[Scroll]apposta contro chi possiede[Waitkey][Scroll]il potere del male. Ancora[Scroll]oggi dovrebbe riposare in[Scroll]silenzio nel cuore della[Waitkey][Scroll]foresta[...] [...] [...][Scroll]Hai capito la leggenda?[Scroll]    > Sì[Scroll]       Per niente[Choose]
-46: Comunque, cerca l'anziano.[2]Qualcuno al villaggio saprà[3]dove si trova. Spero che tu[Waitkey][Scroll]lo trovi presto. [Name],[Scroll]va' con prudenza[...]
+46: Ad ogni modo, cerca[2]l'anziano. Qualcuno al[3]villaggio saprà dove si trova.[Waitkey][Scroll]Speriamo che tu lo trovi[Scroll]presto. [Name] caro, va'[Scroll]con prudenza, mi raccomando[...]
 47: Oh, [Name]! Che bel ragazzo[2]sei diventato. Ti prego,[3]salva noi del villaggio.
 48: Ehi! Ecco [Name], il[2]ricercato! Soldati! Qualcuno![3]Venite, presto!
-49: Mmm[...] Finalmente hai[2]raccolto i tre Amuleti![3]E' ora di andare nel Bosco[Waitkey][Scroll]Perduto. Se hai davvero[Scroll]coraggio, sarà la spada[Scroll]stessa a sceglierti[...]
+49: Mmm[...] Finalmente hai[2]raccolto i tre Amuleti![3]Ora va' nel Bosco Perduto.[Waitkey][Scroll]Se sei il vero Eroe, sarà[Scroll]la spada stessa a sceglierti.[Scroll][...]   [...]   [...]
 50: Non ho più l'età per lottare.[2]Ogni mia speranza è in te[...]
 51: Proprio così, io sono[2]Sahasrahla, l'anziano, uno[3]dei discendenti dei Sette[Waitkey][Scroll]saggi. [...]   [...]   [...][Scroll]Come? [Name], così giovane[Scroll]cerchi la spada che scaccia[Waitkey][Scroll]il male? Quella spada non[Scroll]può usarla chiunque.[Scroll]Il popolo di Hylia narra che[Waitkey][Scroll]solo l'Eroe che sconfiggerà[Scroll]tre mostri e otterrà i tre[Scroll]Amuleti potrà impugnarla.[Waitkey][Scroll][...]   [...]   [...][Scroll]Vuoi tentare la prova?[Scroll]    > Sì![Scroll]       Certo![Choose]
 52: Bene. Allora, riuscirai a[2]prendere l'Amuleto del[3]Coraggio che si trova nel[Waitkey][Scroll]Palazzo dell'Est? Se me lo[Scroll]porterai, ti racconterò[Scroll]ciò che so.[Sound 45][Waitkey][Scroll]Ora va' al palazzo.
@@ -111,9 +111,9 @@
 111: Hai ricevuto lo Specchio[2]Magico! Uno specchio azzurro,[3]limpido e bellissimo[...][Waitkey][Scroll]Ti sembra che possa[Scroll]risucchiarti dentro[...]
 112: Ecco!  La Spada Suprema![2][...]  [...]  [...][3]No, non è questa[...] Peccato.
 113: [Window 02][Speed 03]Da qualche parte risuona[2]la voce dell'anziano[3]Sahasrahla[...] [...] [...][Waitkey][Scroll][Name], hai ottenuto la[Scroll]Spada Suprema, la spada che[Scroll]scaccia il male. Il suo[Waitkey][Scroll]splendore è la tua stessa[Scroll]forza. Con quella spada[Scroll]potrai spezzare la magia[Waitkey][Scroll]del sacerdote! Il destino[Scroll]del regno è nelle tue mani.[Scroll]Conto su di te, [Name][...]
-114: Eh eh! Ottimo. Questa è la[2]Pozione Vita. Bevila per[3]recuperare energia.
-115: Eh eh! Ottimo. Questa è la[2]Pozione Magica. Bevila per[3]recuperare la Magia.
-116: Eh eh! Ottimo. Questa è la[2]Pozione Curatutto. Bevila per[3]recuperare energia e Magia.
+114: Eh eh! Grazie mille! Questa[2]è la Pozione Vita. Ti fa[3]recuperare energia.
+115: Eh eh! Grazie mille! Questa[2]è la Pozione Magica. Ti fa[3]recuperare la Magia.
+116: Eh eh! Grazie mille! Questa[2]è la Pozione Curatutto. Ti[3]fa recuperare energia e Magia.
 117: Hai avuto in prestito il[2]Retino per Farfalle! Forse[3]si possono catturare anche[Waitkey][Scroll]altre cose[...] E' un segreto.
 118: Hai trovato la Corazza Blu![2]Riduce i danni che subisci[3]dai nemici. Che bello!
 119: Hai trovato la Corazza Rossa![2]Riduce i danni ancora più[3]della Corazza Blu!
@@ -128,10 +128,10 @@
 128: Dicono che la Triforza abbia[2]trasformato questo mondo per[3]il desiderio di Ganon.[Waitkey][Scroll]Quale desiderio, chiedi?[Scroll]Diventare re del mondo[Scroll]intero. Chissà se ci riuscirà,[Waitkey][Scroll]quando avrà raccolto[Scroll]abbastanza energia dal[Scroll]Mondo delle Tenebre[...]
 129: Un tempo camminavo nel Bosco[2]Perduto, nel Mondo della Luce,[3]e finii in un varco magico.[Waitkey][Scroll]Prima di accorgermene, ero nel[Scroll]Bosco d'Ossa del Mondo delle[Scroll]Tenebre. Pare che le due[Waitkey][Scroll]foreste siano collegate.
 130: Ho sentito che le Bombe[2]battono facilmente i giganti[3]con un occhio solo, gli Hinox.[Waitkey][Scroll]Questa è la mia storia!
-131: Scusa se abbaio così, ma[2]smettila di dar fastidio a[3]noi alberi!
+131: Piantala di fare cose[2]che mi danno sui nervi!
 132: Hai l'Amuleto della Forza![2]Ora hai raccolto tutti e[3]tre gli Amuleti!  Ora va'[Waitkey][Scroll]nel Bosco Perduto a prendere[Scroll]la Spada Suprema!
 133: Hai l'Amuleto della Saggezza![2]Il tuo potere è aumentato![3]Ora vai a prendere l'ultimo!
-134: Bene, cominciamo! Questo è il[2]tiro a segno. Per 20 Rupie[3]ti do 5 frecce.[Waitkey][Scroll]Se colpisci di fila, vinci[Scroll]un sacco di Rupie![Waitkey][Scroll]Che ne dici, ragazzo?[Scroll]    > Giochiamo[Scroll]       Me ne vado[Choose]
+134: Avanti, avanti! Ecco il tiro[2]a segno! Per 20 Rupie ti do[3]5 frecce.[Waitkey][Scroll]Se colpisci di fila, vinci[Scroll]un sacco di Rupie![Waitkey][Scroll]Allora, giovanotto, ci stai?[Scroll]    > Giochiamo[Scroll]       Me ne vado[Choose]
 135: Bene!  Mira con cura![2]Pronto?  VIA!
 136: Beh, puoi girarti e uscire[2]da dove sei entrato.[3]Buona giornata! Ciao!
 137: Vuoi continuare, eh?[2]    > Continuo[3]       Meglio smettere[Choose]
@@ -140,7 +140,7 @@
 140: Salve.  Hai perso questo?[2]    > Sì[3]       No, non è mio[Choose]
 141: Mi piacciono le persone[2]oneste. Per questo ti[3]regalerò qualcosa di meglio!
 142: Sei sicuro che non sia tuo?[2]    > Davvero, non lo è[3]       A dire il vero, sì[Choose]
-143: Sei un bugiardo spudorato![2]Riprenditelo subito!
+143: Le bugie non si dicono, no,[2]no! Riportatelo a casa!
 144: Hai preso il Boomerang[2]Magico! Ora puoi lanciarlo[3]più veloce e più lontano.
 145: Lo scudo è diventato più[2]grande! Le palle di fuoco[3]non ti fanno più paura!
 146: Oh, ecco le Frecce d'Argento[2]che daranno il colpo di[3]grazia a Ganon!
@@ -157,15 +157,15 @@
 157: Non so chi tu sia, ma se vai[2]sul monte, mi porteresti[3]con te? Ho perso la mia[Waitkey][Scroll]lanterna[...]
 158: Le fanciulle offerte in[2]sacrificio sono ancora vive[3]da qualche parte. Io credo[Waitkey][Scroll]che verrà un Eroe a salvarle,[Scroll]e lo aspetto[...][Scroll]Oh, mi sono messo a[Waitkey][Scroll]chiacchierare[...] Grazie di[Scroll]tutto da parte di un vecchio.[Scroll]Ah, giusto. Se finisci in un[Waitkey][Scroll]cerchio magico, guarda il tuo[Scroll]riflesso in questo specchio.
 159: Il Re è stato di certo[2]ingannato dal sacerdote, che[3]vuole aprire un varco al[Waitkey][Scroll]potere del male. Nella torre[Scroll]in cima al monte c'è una[Scroll]sfera chiamata Perla Lunare.[Waitkey][Scroll]Trovala a ogni costo.[Scroll]Io posso solo farti[Scroll]riposare[...] Vieni quando[Waitkey][Scroll]vuoi.
-160: [1]La Perla Lunare protegge[2]l'eroe che si reca nella[3]Terra d'Oro dalla magia che[Waitkey][Scroll]muta l'aspetto delle persone.[Scroll]Tu che l'hai trovata sei[Scroll]l'eroe che aspettavo. Ti[Waitkey][Scroll]prego, salva mia nipote!
-161: Oh, [Name]. Pare che il[2]sacerdote abbia unito i due[3]mondi vicino al castello.[Waitkey][Scroll]Se vuoi andare nel Mondo[Scroll]delle Tenebre, va' al[Scroll]castello.
+160: [1]La Perla Lunare protegge[2]l'eroe che si reca nella[3]Terra d'Oro dalla magia che[Waitkey][Scroll]muta l'aspetto delle persone.[Scroll]Tu che l'hai trovata sei[Scroll]l'eroe che aspettavo. Ti[Waitkey][Scroll]prego, salva mia nipote![Scroll]Io posso solo farti[Scroll]riposare[...] Vieni quando[Waitkey][Scroll]vuoi.
+161: Oh, [Name]. Pare che il[2]sacerdote abbia unito i due[3]mondi vicino al castello.[Waitkey][Scroll]Se vuoi andare nel Mondo[Scroll]delle Tenebre, va' al[Scroll]castello.[Waitkey][Scroll]Io posso solo farti[Scroll]riposare[...] Vieni quando[Scroll]vuoi.
 162: [...]ronf[...] Mio figlio amava[2]suonare l'ocarina, ma è[3]andato a cercare la Triforza[Waitkey][Scroll]e non è più tornato[...][Waitkey][Scroll]Chissà dove sarà e cosa[Scroll]starà facendo[...] Zzzzz[...][Scroll]Zzzzz[...]
 163: [...]ronf[...] Ma, ma questa è[2]l'ocarina di mio figlio[...]![3]Hai incontrato mio figlio?[Waitkey][Scroll]Dov'è? Stava bene?[Scroll][...] [...] [...] [...][Scroll]Capisco[...] No, non serve[Waitkey][Scroll]che tu dica niente. Lo[Scroll]capisco dalla tua faccia.
 164: Vuoi tenerla tu, l'ocarina?[2]E al posto di mio figlio, fai[3]sentire la sua melodia[Waitkey][Scroll]all'uccello del villaggio[...][Scroll]Te ne prego. Anche mio figlio[Scroll]ne sarebbe felice[...] [...][Waitkey][Scroll]Solo che avrei voluto[Scroll]rivederlo ancora una[Scroll]volta[...]
 165: Zzzzzzz  Zzzzzzzz[2][...]  [...]  [...][3]Ronf  Zzzzzz  Zzzzzz
 166: Oh, [Name][...] Si dice in giro[2]che tu abbia rapito la[3]Principessa, ma io non ci credo.
 167: M-mi arrendo! Con quelle[2]gambe hai rapito la[3]Principessa Zelda, eh[...][Waitkey][Scroll]Eppure non sembri così[Scroll]cattivo. Comunque, se sei[Scroll]così veloce, prova a[Waitkey][Scroll]lanciarti contro un po' di[Scroll]cose[...] Pare che sugli[Scroll]alberi di questo villaggio[Waitkey][Scroll]ci sia roba che fa comodo.[Scroll]Beh, prova, eh!
-168: Se hai tempo per leggere[2]questo cartello, dovresti[3]andare subito al traguardo!
+168: Ehi, ehi! Se hai tempo da[2]perdere con questo cartello,[3]fila subito al traguardo!
 169: Darò un Frammento di Cuore[2]a chi indossa il Mantello.
 170: Sventura a chi getta[2]qualcosa in questo stagno!
 171: Di qua [Up] Foresta d'Ossa[3]Di qua [Down] Villaggio dei Reietti
@@ -233,17 +233,17 @@
 233: Hai già trovato la mia ocarina?[2]Spero che la trovi presto.
 234: Grazie, [Name][...] Ma pare[2]che io non possa più[3]suonarla. Tienila tu.[Waitkey][Scroll]E se andrai nel villaggio[Scroll]dove abitavo, dalla al[Scroll]vecchio che sonnecchia[Waitkey][Scroll]sempre[...] [...] [...][Scroll]Ah, sto perdendo i sensi[...][Scroll]Ti prego, fammi sentire il[Waitkey][Scroll]suo suono un'ultima volta[...]
 235: [Position 01]Hocus pocus![2]Troverai l'anziano[3]Sahasrahla[...]
-236: [Position 01]Abracadabra alakazam![2]Trova il Libro di Mudora al[3]villaggio e portalo nel[Waitkey][Scroll]deserto.
+236: [Position 01]Abracadabra alakazam![2]Il Libro di Mudora del[3]villaggio apre l'ingresso[Waitkey][Scroll]del deserto.
 237: [Position 01]Hocus pocus![2]Un discendente dei Sette[3]saggi vive nel deserto.
 238: [Position 01]Abracadabra alakazam![2]Trova un fungo nel bosco e[3]portalo alla Bottega Magica.
 239: [Position 01]Hocus pocus![2]Risali il fiume e troverai[3]un lago pieno di Zora.
 240: [Position 01]Abracadabra alakazam![2]Cerca la Perla Lunare nella[3]torre sulla montagna.
 241: [Position 01]Hocus pocus![2]Il corpo del sacerdote non può[3]essere ferito, nemmeno dalla[Waitkey][Scroll]Spada Suprema.
 242: [Position 01]Abracadabra alakazam![2]Perché non salti nel pozzo[3]vicino al fabbro?
-243: [Position 01]Oggi non mi sento bene.[2]Torna un'altra volta.
-244: [Position 01]Ah, che faccia interessante[...][2]Vuoi che ti predica il[3]futuro?[Waitkey][Scroll]Ti farò un buon prezzo[...][Scroll]    > Predicimelo[Scroll]       Passo[Choose]
-245: [Position 01]Allora prendo [Number 00][Number 01] Rupie.[2]Alla tua salute! Iiihaa!
-246: [Position 01]Mmm[...] Peccato. Aspetterò[2]il tuo ritorno.
+243: [Position 01]Ahimè, quest'oggi non sono[2]in vena. Attenderò la[3]vostra prossima visita.
+244: [Position 01]Oh, sul vostro volto vedo[2]un brutto presagio[...] Su,[3]su, vi leggerò la sorte.[Waitkey][Scroll]Vi farò un buon prezzo[...][Scroll]    > Leggetemi la sorte[Scroll]       No, grazie[Choose]
+245: [Position 01]Prendo dunque [Number 00][Number 01] Rupie.[2]Che possiate stare sempre[3]in salute[...] Hiii-ya!
+246: [Position 01]Mmm[...] Che peccato[...][2]Attenderò di nuovo la[3]vostra visita.
 247: [Position 01]Hocus pocus![2]Nel Deserto Mistero si erge[3]un oggetto di pietra.
 248: [Position 01]Abracadabra alakazam![2]Per i tesori, parla con chi[3]vende chiacchiere nelle[Waitkey][Scroll]grotte del Mondo delle Tenebre.
 249: [Position 01]Hocus pocus![2]Il compagno del fabbro si[3]trova nel Villaggio dei[Waitkey][Scroll]Reietti.
@@ -257,14 +257,14 @@
 257: Eh eh. Non perdo tempo a[2]parlare con chi non ha Rupie.[3]Sparisci!
 258: Eh eh. Grazie. A dire il vero,[2]un tempo ero un ladro nel[3]Mondo della Luce. A un certo[Waitkey][Scroll]punto i miei compari ebbero[Scroll]paura di essere presi, e se[Scroll]la diedero a gambe.[Waitkey][Scroll]Uno di loro era un asso con i[Scroll]grimaldelli. Ma oggi lo[Scroll]nasconde fingendosi uno[Waitkey][Scroll]strano tipo di mezza età.[Scroll]Eh eh eh[...]
 259: Eh eh. Grazie. Sai, nella[2]Piramide ho visto una donna[3]bellissima, ma qualcuno ha[Waitkey][Scroll]sigillato la porta. Dicono[Scroll]che una bomba normale non[Scroll]basti[...]
-260: Eh eh. Grazie. In effetti[2]c'è un mostro che scatena la[3]tempesta sulla palude. Se[Waitkey][Scroll]cominciasse a soffiare un[Scroll]vento abbastanza forte,[Scroll]scommetto che smetterebbe[Waitkey][Scroll]di piovere.
+260: Eh eh. Grazie. Pare che[2]questa pioggia la faccia[3]cadere un mostro della palude.[Waitkey][Scroll]Se muovi l'aria con un potere[Scroll]più forte del suo, forse[Scroll]smetterà di piovere.
 261: Coff coff[...] [Name], hai[2]un'ampolla per tenerci un[3]insetto?[Waitkey][Scroll]Capisco. Non ne hai[...][Scroll]Coff[...]
 262: Sono debole e non posso[2]uscire[...] Coff coff[...][3]Dicono tutti che mi ha fatto[Waitkey][Scroll]male l'aria dei mostri che[Scroll]scende dal bosco e dal monte,[Scroll]ma[...] Coff[...] Questo è il[Waitkey][Scroll]retino che userò quando[Scroll]starò meglio, ma intanto lo[Scroll]presto a te.
 263: Sniff[...] Spero di guarire[2]presto[...][3]Coff coff[...]
 264: [...]  [...]  [...]  [...]  [...]  [...][2][...]  [...]  [...]
-265: Perché hai preso il cartello?[2]C'è scritto chiaro e tondo di[3]lasciarmi in pace!  Uffa!
+265: Perché[...]  [...]  [...]  [...]
 266: Sai che una volta ero un[2]ladro? Senti, ti apro lo[3]scrigno, ma non dirlo a[Waitkey][Scroll]nessuno, d'accordo?[Scroll]Me lo prometti?[Scroll]    > Prometto di tacere[Scroll]       Lo dirò a tutti[Choose]
-267: OK, se è così che vuoi,[2]spero che ti trascinerai quello[3]scrigno per sempre!
+267: E allora trascinati dietro[2]quello scrigno per sempre!
 268: Ricorda, hai promesso[...][2]Non dirlo a nessuno.
 269: Bene, porta qui quello[2]scrigno[...]  Sul serio, non[3]dirlo a nessuno.
 270: [Waves][Snake][Waves][Snake][Waves][Snake][Waves][Snake][Waves][Snake][Waves][Waves][Waves][Snake][2][Waves][Ankh][Snake][Snake][Ankh][Waves][Ankh][Snake][Waves][Ankh][Snake][Waves][Ankh][Snake][Waves][Ankh][3][Waves][Snake][Waves][Snake][Waves][Snake][Waves][Ankh][Waves][Ankh]
@@ -292,41 +292,41 @@
 292: Gyaaaah![2]C-che luce accecante!
 293: Ah[...] aspetta, ti prego.[2]Non andare da quella parte[...]
 294: Il mio nome è Aginah. Pare[2]che nella Terra d'Oro[3]sigillata dai Sette saggi[Waitkey][Scroll]stia accadendo qualcosa[...][Scroll]E' il presagio del Grande[Scroll]Cataclisma, la profezia[Waitkey][Scroll]tramandata fra chi ha il[Scroll]sangue degli Hylia, a[Scroll]cominciare dai Sette saggi.[Waitkey][Scroll]La profezia dice, "L'Eroe[Scroll]starà nel deserto con il[Scroll]Libro di Mudora"[...][Waitkey][Scroll]Con il Libro di Mudora si[Scroll]capisce la lingua del popolo[Scroll]di Hylia. Dovrebbe essere[Waitkey][Scroll]nella casa dei libri del[Scroll]villaggio[...] Prendilo a[Scroll]ogni costo. Se sei tu[Waitkey][Scroll]colui che diventerà[Scroll]l'Eroe[...]
-295: Con i tre Amuleti hai[2]dimostrato di possedere[3]saggezza, coraggio e forza.[Waitkey][Scroll]Se hai davvero coraggio, va'[Scroll]nel bosco e prendi la Spada[Scroll]Suprema che vi dorme.
+295: I tre Amuleti sono riuniti,[2]dunque. Se tu sei il vero[3]Eroe, che unisce in sé[Waitkey][Scroll]saggezza, coraggio e forza,[Scroll]anche la Spada Suprema che[Scroll]dorme nel bosco sarà tua.
 296: Ah!  E' il Libro di Mudora.[2]Con questo potrai leggere la[3]lingua del popolo Hylia.
-297: Sei davvero l'Eroe. Sono certo[2]che riporterai la pace in[3]questa terra.
-298: Guarda come sei cresciuto[2]dopo la prova nel deserto.[3]Sei un giovane molto[Waitkey][Scroll]promettente.
+297: O vero Eroe[...] Confido che[2]riporterai ancora una volta[3]la pace in questa terra[...]
+298: Superata una prova, a[2]quanto pare, sei cresciuto.[3]Mi rassicura assai, davvero.
 299: Sei tu che disturbi il mio[2]pisolino? Ti do questo,[3]ma vattene!
-300: Non ho altro da darti,[2]quindi prendi questo!
-301: Ehi [Name]! Una strana nebbia[2]è calata sul bosco. Se ci vai,[3]stai attento.
-302: Quest'albero sembra strano[2]mentre lo tagliamo. Beh,[3]torniamo al lavoro!
-303: Pare che la nebbia nel bosco[2]si sia diradata. Grazie! Ora[3]possiamo tornarci! Vero,[Waitkey][Scroll]fratello?
-304: Ehi, [Name]! Sto litigando con[2]mio fratello minore, così ho[3]sigillato la porta della sua[Waitkey][Scroll]stanza.
+300: Non ho altro da darti![2]Accontentati di questo!
+301: Ehi, [Name]! Ultimamente una[2]strana nebbia copre il bosco.[3]Non ci si entra alla leggera.
+302: Non che importi, ma[2]quest'albero si taglia in[3]modo strano. Forza! Zic zac!
+303: Ehi, pare che la nebbia nel[2]bosco si sia diradata. Meno[3]male! Ci tornerò. Vero,[Waitkey][Scroll]fratello?
+304: Ehi, [Name]! Sto litigando[2]con il mio fratellino. Gli[3]ho murato il passaggio!
 305: Allora hai sfondato il muro,[2]eh? Beh[...] forse andrò a[3]fare pace con lui[...]
 306: Ehi [Name], vieni dalla[2]stanza del mio fratellone?[3]E' ancora arrabbiato?
-307: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll][...] Anche questo mondo un[Scroll]tempo era la Terra d'Oro,[Scroll]dove si trovava la Triforza.[Waitkey][Scroll]Ma il desiderio malvagio[Scroll]dell'uomo che l'ha presa,[Scroll]Ganon, il capo dei ladri,[Waitkey][Scroll]l'ha ridotto così[...][Scroll]Pare che, accumulato potere,[Scroll]voglia dominare anche il[Waitkey][Scroll]nostro Mondo della Luce.[Scroll]Usando come chiavi noi sette[Scroll]fanciulle, eredi del potere[Waitkey][Scroll]dei saggi, vuole spezzare il[Scroll]sigillo e aprire un varco più[Scroll]grande vicino al castello.[Waitkey][Scroll]Ma quel varco non è ancora[Scroll]del tutto aperto. Siamo[Scroll]ancora in tempo. Se noi sette[Waitkey][Scroll]saremo riunite, la barriera[Scroll]che nasconde Ganon cadrà.[Scroll]Col mio potere ti indicherò[Waitkey][Scroll]dove sono le altre fanciulle.[Scroll]Credo che sconfiggerai Ganon.[Scroll]Allora anche noi torneremo[Waitkey][Scroll]come prima. [...] [...] [...][Sound 45]
+307: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll][...] Anche questo mondo un[Scroll]tempo era la Terra d'Oro,[Scroll]dove si trovava la Triforza.[Waitkey][Scroll]Ma il desiderio malvagio[Scroll]dell'uomo che l'ha presa,[Scroll]Ganon, il capo dei ladri,[Waitkey][Scroll]l'ha ridotto così[...][Scroll]Pare che, accumulato potere,[Scroll]voglia dominare anche il[Waitkey][Scroll]nostro Mondo della Luce.[Scroll]Usando come chiavi noi sette[Scroll]fanciulle, eredi del potere[Waitkey][Scroll]dei saggi, vuole spezzare il[Scroll]sigillo e aprire un varco più[Scroll]grande vicino al castello.[Waitkey][Scroll]Ma quel varco non è ancora[Scroll]del tutto aperto. Siamo[Scroll]ancora in tempo. Se noi sette[Waitkey][Scroll]saremo riunite, la barriera[Scroll]che nasconde Ganon cadrà.[Scroll]Col mio potere ti indicherò[Waitkey][Scroll]dove sono le altre fanciulle.[Scroll]So che sconfiggerai Ganon.[Scroll]Allora anche noi torneremo[Waitkey][Scroll]come prima. [...] [...] [...][Sound 45]
 308: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll][...] La Triforza esaudisce[Scroll]il desiderio di chi la tocca,[Scroll]finché quella persona vive[...][Waitkey][Scroll]Per questo fu custodita nella[Scroll]Terra d'Oro e solo pochi[Scroll]eletti ne conoscevano il[Waitkey][Scroll]luogo. Ma a un certo punto[Scroll]quel sapere andò perduto[...][Scroll]E chi ritrovò la Terra d'Oro[Waitkey][Scroll]fu un ladro di nome[Scroll]Ganondorf. Per fortuna, però,[Scroll]non sapeva come tornare nel[Waitkey][Scroll]Mondo della Luce[...][Scroll]Ricorda, tu hai lo Specchio[Scroll]Magico, che solo l'Eroe sa[Waitkey][Scroll]usare! Oltre al varco sul[Scroll]Monte Morte ce ne sono altri.[Scroll]Con lo specchio puoi passare[Waitkey][Scroll]da un mondo all'altro e[Scroll]scovare i mostri nascosti[Scroll]nel Mondo delle Tenebre![Waitkey][Scroll]Il ladro Ganondorf[...] anzi,[Scroll]Ganon, il malvagio Re delle[Scroll]Tenebre, solo tu puoi[Waitkey][Scroll]sconfiggerlo[...] Prego per te.
 309: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll][...] Conosci la profezia[Scroll]del Grande Cataclisma? Io[Scroll]l'ho sentita così[...][Waitkey][Scroll]Se un essere dal cuore[Scroll]malvagio otterrà la Triforza,[Scroll]apparirà di certo un Eroe[Waitkey][Scroll]che abbatterà colui che è[Scroll]l'origine del Grande[Scroll]Cataclisma. Ma se l'Eroe[Waitkey][Scroll]cadrà, il mondo finirà nelle[Scroll]mani del malvagio[...][Scroll]Sì, solo chi discende dai[Waitkey][Scroll]Cavalieri, che proteggevano[Scroll]il Regno di Hylia,[Scroll]può diventare l'Eroe[...] E[Waitkey][Scroll]quel sangue scorre in te.[Scroll]Salva la Principessa Zelda,[Scroll]mi raccomando.
-310: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll]Quando i Sette saggi[Scroll]sigillarono il passaggio per[Scroll]il Mondo delle Tenebre, a[Waitkey][Scroll]difenderli dagli attacchi[Scroll]dei demoni furono i[Scroll]Cavalieri. Ho sentito che in[Waitkey][Scroll]quella battaglia la loro[Scroll]stirpe si estinse quasi del[Scroll]tutto[...] Forse tu sei[Waitkey][Scroll]l'ultimo ad avere il sangue[Scroll]dei Cavalieri[...] Che strano[Scroll]che proprio l'ultimo celi[Waitkey][Scroll]il potere di diventare[Scroll]l'Eroe. Tu di certo[Scroll]sconfiggerai Ganon! Che la[Waitkey][Scroll]via dell'Eroe ti conduca[Scroll]fino alla Triforza.
+310: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll]Quando i Sette saggi[Scroll]sigillarono il passaggio per[Scroll]il Mondo delle Tenebre, a[Waitkey][Scroll]difenderli dagli attacchi[Scroll]dei demoni furono i[Scroll]Cavalieri. Ho sentito che in[Waitkey][Scroll]quella battaglia la loro[Scroll]stirpe si estinse quasi del[Scroll]tutto[...] Forse tu sei[Waitkey][Scroll]l'ultimo ad avere il sangue[Scroll]dei Cavalieri[...] Che strano[Scroll]che proprio l'ultimo celi[Waitkey][Scroll]il potere di diventare[Scroll]l'Eroe. Tu di certo[Scroll]sconfiggerai Ganon!
 311: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll]Si dice che il popolo di[Scroll]Hylia sapesse usare poteri[Scroll]misteriosi, come i Sette[Waitkey][Scroll]saggi. Ma col passare degli[Scroll]anni il sangue degli Hylia[Scroll]si è affievolito, e anche[Waitkey][Scroll]noi discendenti dei saggi[Scroll]non abbiamo più un grande[Scroll]potere. Ma con la forza dei[Waitkey][Scroll]Cavalieri, custodi del[Scroll]coraggio, il potere dei[Scroll]saggi, custodi della[Waitkey][Scroll]saggezza, crescerà! Manca[Scroll]poco prima che il varco[Scroll]fra Luce e Tenebre aperto[Waitkey][Scroll]al castello si spalanchi del[Scroll]tutto. Se sconfiggerai Ganon,[Scroll]questo mondo svanirà e la[Waitkey][Scroll]Triforza attenderà di nuovo[Scroll]il suo prossimo possessore.[Scroll]Credo in te[...] Forza[...]
 312: [Speed 02][Position 01][Window 02][Name], grazie a te sono[2]sfuggita dalle mani dei[3]demoni. Grazie[...][Waitkey][Scroll]Ganon ci ha radunate perché[Scroll]con il suo solo potere non[Scroll]poteva spezzare il sigillo[Waitkey][Scroll]dei Sette saggi. Così, per[Scroll]mezzo del sacerdote Agahnim,[Scroll]ha fatto portare nel Mondo[Waitkey][Scroll]delle Tenebre noi sette[Scroll]fanciulle eredi dei saggi.[Scroll]Spezzato il sigillo col[Waitkey][Scroll]nostro potere, non gli[Scroll]servivamo più. Ci ha chiuse[Scroll]nei Cristalli e affidate ai[Waitkey][Scroll]mostri. Ma non sapere di te[Scroll]è stato il suo errore. Ora[Scroll]la Principessa Zelda ti[Waitkey][Scroll]aspetta nella Rocca[Scroll]Tartaruga. Corri da lei!
 313: [Speed 02][Position 01][Window 02][Name], grazie di essere[2]giunto fin qui. Lo sapevo,[3]sei tu l'Eroe della leggenda.[Waitkey][Scroll]L'ho sentito fin dalla prima[Scroll]volta che ci siamo visti.[Scroll][...]  [...]  [...][Waitkey][Scroll]Ganon ha alzato una barriera[Scroll]attorno alla torre sul Monte[Scroll]Morte e aspetta il momento[Waitkey][Scroll]di passare il varco fra i due[Scroll]mondi. Se arrivasse nel Mondo[Scroll]della Luce, forse non[Waitkey][Scroll]potremmo più fermarlo. Ma[Scroll]in questo spazio chiuso, lo[Scroll]troverai ovunque fugga.[Waitkey][Scroll]Prendi i sette Cristalli e[Scroll]corri alla Torre di Ganon.[Scroll]La barriera la spezzeremo[Waitkey][Scroll]noi con il nostro potere.[Scroll][Name][...] riportiamo la pace[Scroll]nel regno, a ogni costo[...][Waitkey][Scroll][...]  [...]  [...][Sound 45]
 314: [Speed 02][Position 01][Window 02]Che la via dell'Eroe ti[2]conduca fino alla Triforza.
 315: [Speed 02][Position 01][Window 02]Hai capito?[2]    >  Sì[3]        Per niente[Choose]
 316: [Name]! Con il potere di noi[2]sette spezzeremo la barriera[3]della Torre di Ganon!
-317: [Speed 02][Position 01][Window 02][Name], grazie di essere[2]giunto fin qui. Lo sapevo,[3]sei tu l'Eroe della leggenda.[Waitkey][Scroll]L'ho sentito fin dalla prima[Scroll]volta che ci siamo visti.[Scroll]Ganon ha alzato una barriera[Waitkey][Scroll]attorno alla torre sul Monte[Scroll]Morte e aspetta il momento[Scroll]di passare il varco fra i due[Waitkey][Scroll]mondi. Se arrivasse nel Mondo[Scroll]della Luce, forse non[Scroll]potremmo più fermarlo. Ma[Waitkey][Scroll]in questo spazio chiuso, lo[Scroll]troverai ovunque fugga.[Scroll]Però ci sono ancora fanciulle[Waitkey][Scroll]che hanno bisogno di te.[Scroll]Quando le avrai salvate[Scroll]tutte, va' alla Torre di[Waitkey][Scroll]Ganon. Col sangue dei Sette[Scroll]saggi nelle vene, spezzeremo[Scroll]di certo la sua barriera.[Waitkey][Scroll][Name][...] Tocca a noi[Scroll]riportare la pace nel regno.
+317: [Speed 02][Position 01][Window 02][Name], grazie di essere[2]giunto fin qui. Lo sapevo,[3]sei tu l'Eroe della leggenda.[Waitkey][Scroll]L'ho sentito fin dalla prima[Scroll]volta che ci siamo visti.[Scroll][...]  [...]  [...][Waitkey][Scroll]Ganon ha alzato una barriera[Scroll]attorno alla torre sul Monte[Scroll]Morte e aspetta il momento[Waitkey][Scroll]di passare il varco fra i due[Scroll]mondi. Se arrivasse nel Mondo[Scroll]della Luce, forse non[Waitkey][Scroll]potremmo più fermarlo. Ma[Scroll]in questo spazio chiuso, lo[Scroll]troverai ovunque fugga.[Waitkey][Scroll]Però ci sono ancora fanciulle[Scroll]che hanno bisogno di te.[Scroll]Quando le avrai salvate[Waitkey][Scroll]tutte, va' alla Torre di[Scroll]Ganon. Col sangue dei Sette[Scroll]saggi nelle vene, spezzeremo[Waitkey][Scroll]di certo la sua barriera.[Scroll][Name][...] riportiamo la pace[Scroll]nel regno, a ogni costo[...]
 318: Oh, messer [Name]. Vi stavo[2]aspettando! Eh eh eh[...][3]Pensavo di far sparire Zelda[Waitkey][Scroll]proprio sotto i vostri occhi.[Scroll]Guardate! Ecco la fine di[Scroll]Zelda!
 319: Oh oh oh[...] Ed ecco che il[2]sigillo dei Sette saggi è[3]felicemente spezzato.[Waitkey][Scroll]Ormai è questione di tempo[Scroll]prima che il potere del male[Scroll]copra tutto il regno[...][Waitkey][Scroll]Dopotutto, nemmeno il[Scroll]leggendario Eroe può nulla[Scroll]contro noi demoni, che[Waitkey][Scroll]abbiamo la Triforza. Oh oh[Scroll]oh, addio!
 320: Oh oh, dunque ci tenete[2]proprio a essere sconfitto[...][3]E allora esaudirò il vostro[Waitkey][Scroll]desiderio!
 321: Grrr[...] Siete davvero[2]l'Eroe. Ma non finisce qui![3]Vi trascinerò nel Mondo[Waitkey][Scroll]delle Tenebre!
 322: Oh oh oh, siete giunto fin[2]qui, messer [Name]. Sono[3]lietissimo di rivedervi.[Waitkey][Scroll]Ma sappiate che non ci sarà[Scroll]una terza volta! Crepate!
-323: Wah ah ah! Cosa vuoi,[2]piccoletto? Hai qualcosa[3]da chiedermi?[Waitkey][Scroll]    >  Voglio le pinne[Scroll]        Passavo di qui[Choose]
-324: Wah ah ah! Ma non regalo[2]le pinne. Le vendo a[3]500 Rupie al[Waitkey][Scroll]paio.[Waitkey][Scroll]Cosa fai?[Scroll]    >  Pago 500 Rupie[Scroll]        Ci rinuncio[Choose]
-325: Wah ah ah! Allora eccoti le[2]pinne. E in più ti faccio un[3]altro regalo. Potrai usare[Waitkey][Scroll]le vie d'acqua segrete che[Scroll]solo noi usiamo per unire[Scroll]fiumi e laghi. Se vedi un[Waitkey][Scroll]mulinello, entraci. Abbine[Scroll]cura, eh! Wah ah ah, addio!
+323: Ehi, cerchi proprio me?[2]    >  Voglio le pinne[3]        Passavo di qui[Choose]
+324: Capisco, ma gratis no, eh![2]Se mi dai 500 Rupie, te le[3]posso anche vendere![Waitkey][Scroll]Cosa fai?[Scroll]    >  Pago 500 Rupie[Scroll]        Ci rinuncio[Choose]
+325: Wah ah ah! Allora eccoti le[2]pinne. E in più ti faccio un[3]altro regalo. Potrai usare[Waitkey][Scroll]le vie d'acqua segrete, solo[Scroll]nostre, che uniscono fiumi[Scroll]e laghi. Se vedi un[Waitkey][Scroll]mulinello, entraci. Abbine[Scroll]cura, eh! Wah ah ah, addio!
 326: Beh, metti da parte le Rupie[2]e torna quando avrai i soldi.[3]Wah ah ah! Ci si vede!
-327: Ah sì? Torna quando vuoi[2]rivedermi.[3]Wah ah ah! Ciao!
+327: Ah sì? Se mai vorrai rivedere[2]la mia faccia, torna pure.[3]Wah ah ah, addio!
 328: Ciao, [Name]! Cerchi il[2]nonno, l'anziano? Non dirlo[3]ai cattivi, eh! Il nonno è[Waitkey][Scroll]nel palazzo a est del[Scroll]castello. Te lo segno sulla[Scroll]mappa, ecco.[Sound 45]
-329: Hai incontrato il nonno? Quando[2]i cattivi se ne saranno andati,[3]potrà tornare a casa al[Waitkey][Scroll]villaggio.
+329: Hai visto il nonno? Se i[2]cattivi sparissero, potrebbe[3]tornare al villaggio[...]
 330: Oh, una faccia nuova. Anche[2]tu sei venuto in questo mondo[3]in cerca del potere dorato?[Waitkey][Scroll]Ma vedi, quel potere poteva[Scroll]usarlo solo il primo che[Scroll]l'avesse toccato. Quell'uomo[Waitkey][Scroll]ha desiderato questo mondo,[Scroll]e questo mondo riflette il[Scroll]suo cuore. Anch'io sono[Waitkey][Scroll]venuto qui accecato[Scroll]dall'avidità, ma chi è come[Scroll]me è diventato un mostro.[Waitkey][Scroll]Per riportare questo mondo[Scroll]alla Terra d'Oro di un tempo,[Scroll]qualcuno deve sconfiggere[Waitkey][Scroll]quell'uomo e il potere deve[Scroll]andare a chi ne è degno[...][Scroll]Fino ad allora aspetterò con[Waitkey][Scroll]questo aspetto. Però, che[Scroll]oggetto dispettoso ci hanno[Scroll]lasciato gli antichi[...][Waitkey][Scroll]Il potere dorato[...][Scroll]la Triforza, eh[...]
 331:      -Stagno Misterioso-[2]Vuoi gettarci qualcosa?[3][Waitkey][Scroll]Cosa farai?[Scroll]    > Getto un oggetto[Scroll]       Lascio stare[Choose]
 332: Meglio di no!
@@ -339,18 +339,18 @@
 339: [2]   Un po' di fortuna.
 340: [2]   Una terribile sventura!
 341: A proposito, la tua fortuna[2]di oggi è[...]
-342: Frammento di Cuore trovato![2]                 [1HeartL][1HeartR]
-343: Frammento di Cuore trovato![2]                 [2HeartL][1HeartR]
-344: Frammento di Cuore trovato![2]                 [3HeartL][3HeartR]
-345: Frammento di Cuore trovato![2]                 [4HeartL][4HeartR][3]I tuoi cuori aumentano!
-346: Portacuori trovato![2]                 [4HeartL][4HeartR][3]I tuoi cuori aumentano!
-347: Viandante stanco, vieni e[2]lascia che allevi le tue[3]fatiche.[Waitkey][Scroll]Ora chiudi gli occhi per[Scroll]un momento[...]
+342: Hai trovato un Frammento[2]di Cuore!      [1HeartL][1HeartR]
+343: Hai trovato un Frammento[2]di Cuore!      [2HeartL][1HeartR]
+344: Hai trovato un Frammento[2]di Cuore!      [3HeartL][3HeartR]
+345: Hai trovato un Frammento[2]di Cuore!      [4HeartL][4HeartR][3]I tuoi cuori aumentano!
+346: Hai trovato un Portacuori![2]                 [4HeartL][4HeartR][3]I tuoi cuori aumentano!
+347: Lascia che allevi le fatiche[2]del viaggio. Chiudi gli[3]occhi per un momento[...]
 348: Wiii! Rotola rotola[...] Oh,[2]sei diventato un coniglietto![3]Eh già, questo mondo somiglia[Waitkey][Scroll]molto al nostro, ma è un[Scroll]po' diverso. E chi ci finisce[Scroll]dentro prende un aspetto che[Waitkey][Scroll]riflette il suo cuore. Io[Scroll]cambio idea di continuo, così[Scroll]sono diventato una palla[...][Waitkey][Scroll]Ma pare che con una sfera[Scroll]chiamata Perla Lunare si[Scroll]torni come prima[...][Waitkey][Scroll]Rotola rotola rotola[...]
-349: Iih! Oh, wow! Non hai cambiato[2]forma! Non sei un tipo[3]qualunque, vero?
+349: Wiii! Ohibò! Non hai[2]cambiato forma? Non sei un[3]tipo qualunque, tu!
 350: Ehi, hai qualcosa da ridire,[2]coniglio da strapazzo? Sono[3]venuto qui per prendermi la[Waitkey][Scroll]Triforza, e guarda come sono[Scroll]finito! E non posso nemmeno[Scroll]tornare nel mio mondo[...][Waitkey][Scroll]Dicono che con la Perla[Scroll]Lunare della Torre di Hera[Scroll]tornerei come prima[...][Waitkey][Scroll]Sono di pessimo umore,[Scroll]accidenti! Sparisci! Sciò!
-351: WOW! Non hai cambiato forma![2]Hai la Perla Lunare, eh?
+351: Uaah! Non hai cambiato forma![2]Ehi, hai trovato la Perla[3]Lunare, eh!
 352: In un mondo così pericoloso[2]ti servono molte cose. Scegli[3]quello che preferisci[...]
-353: Ciao, posso aiutarti? Puoi[2]aprire due forzieri per 30 Rupie.[3]Perché non giochi?[Waitkey][Scroll]Cosa farai?[Scroll]    > Gioco[Scroll]       Magari un'altra volta[Choose]
+353: Benvenuto! Con 30 Rupie puoi[2]aprire due forzieri.[3]Dai, fatti una partita![Waitkey][Scroll]Cosa farai?[Scroll]    > Gioco[Scroll]       Magari un'altra volta[Choose]
 354: Sarò qui quando vorrai[2]giocare. Ci si vede!
 355: Aspetta, ragazzo! Devi pagare[2]le Rupie prima di aprire i[3]forzieri!
 356: Non puoi aprire altri[2]forzieri. Il gioco è finito.
@@ -364,19 +364,19 @@
 364: Grazie! Questa è un'Ape. Non[2]ho idea di cosa tu ci possa[3]fare.
 365: Grazie! Questo ti ridà un[2]cuore.
 366: Oh oh[...] Per vendertelo ti[2]serve un'Ampolla vuota.
-367: Ora non puoi portarne[2]altri, ma potrebbero[3]servirti più tardi!
+367: Non puoi portarne di più.[2]Desideri qualcos'altro?
 368: Non avrei mai creduto che un[2]moccioso come te mi mettesse[3]alle strette! Hai respinto[Waitkey][Scroll]per ben due volte il mio[Scroll]alter ego, Agahnim, il[Scroll]sacerdote delle Tenebre[...][Waitkey][Scroll]Ma non ti darò la Triforza.[Scroll]Ti distruggerò e realizzerò[Scroll]il mio desiderio di dominare[Waitkey][Scroll]la Luce e le Tenebre!
 369: Moccioso, non sei male! Ma[2]saprai spezzare questa arte[3]segreta delle Tenebre[...]?[Waitkey][Scroll]Fatti sotto!
-370: Ehi, ragazzo! Questo è il covo[2]di una banda di ladri. Non[3]puoi entrare così![Waitkey][Scroll]Comunque, un nostro ex membro[Scroll]gironzola all'ingresso del[Scroll]Deserto Mistero. Chissà che[Waitkey][Scroll]combina[...]
-371: Ehi, [Name]! Un tempo questo[2]era il covo di un ladro.[3]Come si chiamava? Ah, sì![Waitkey][Scroll]Lo chiamavano Cieco, perché[Scroll]odiava tanto la luce forte.
+370: Ehi, ragazzo! Questo è il[2]covo di noi ladri! Non[3]entrare senza permesso![Waitkey][Scroll]Comunque, pare che un nostro[Scroll]ex compagno stia all'ingresso[Scroll]del Deserto Mistero.
+371: Ehi, [Name]! Un tempo questo[2]era il covo di un ladro.[3]Come si chiamava? Ah, sì![Waitkey][Scroll]Si chiamava Cieco, e pare[Scroll]che odiasse i posti luminosi.
 372: [Speed 02][Position 00][Window 02]Benvenuto, [Name][...][2]Io   sono   l'Essenza   della[3]Triforza.[Waitkey][Scroll][...]   [...]   [...][Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]La Triforza è il potere[2]dorato donato dagli dei.[3]Esaudisce i desideri nel[Waitkey][Scroll]cuore di chi la tocca.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Se la tocca chi ha il cuore[2]giusto, esaudisce desideri[3]giusti[...] Se la tocca un[Waitkey][Scroll]malvagio, esaudisce desideri[Scroll]malvagi[...][Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Più il desiderio è forte,[2]più la Triforza mostra il[3]suo potere.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Il desiderio di Ganon era[2]impadronirsi del mondo. Quel[3]desiderio malvagio mutò la[Waitkey][Scroll]Terra d'Oro nel Mondo delle[Scroll]Tenebre.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Lì Ganon accumulò potere per[2]comparire nel Mondo della[3]Luce e realizzare il suo[Waitkey][Scroll]desiderio.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Ma ora che Ganon, che toccò[2]la Triforza, è caduto, anche[3]il Mondo delle Tenebre svanirà.[Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]La Triforza attende un nuovo[2]possessore. Il potere dorato[3]è nelle tue mani[...][Speed 01][Waitkey][1]                                          [2]                                          [3]                                          [Speed 02][1]Su, toccala, seguendo il[2]desiderio del tuo cuore[...][3][...]  [...]  [...]  [...]
-373: Prenditelo e basta, avidone!
+373: Accidenti! Prenditelo, ladro!
 374: Hic! Ho visto una signora[...][2]Era davvero incredibile[...][3]Su per il fiume, alla Cascata[Waitkey][Scroll]dei Desideri[...] Che bellezza.[Scroll][Name], devi incontrarla[Scroll]almeno una volta. Ti piacerà[Waitkey][Scroll]proprio tanto.
-375: Prendi queste Rupie, ma non[2]dire a nessuno che sono mie.[3]Resti tra noi, d'accordo?
-376: C'è qualcosa di buono nella[2]grotta a est del Lago Hylia.[3]Che resti tra noi.
-377: Puoi guadagnare tante Rupie[2]sconfiggendo i nemici.[3]Che resti tra noi.
-378: [Name], sapevi che se[2]frantumi i nemici congelati[3]con il Martello Magico, spesso[Waitkey][Scroll]ottieni delle Giare Magiche?
-379: Devi cercarahla per[2]trovare Sahasrahla.
+375: Prendi queste Rupie. Non[2]dirlo a nessuno, eh!
+376: Nella grotta a est del Lago[2]Hylia vive qualcosa.[3]Non dirlo a nessuno, eh!
+377: Se sconfiggi i nemici[2]immobilizzati, lasciano[3]spesso delle Rupie.[Waitkey][Scroll]Non dirlo a nessuno, eh!
+378: Lo sai, [Name], che se[2]frantumi col Martello Magico[3]un nemico congelato, ricevi[Waitkey][Scroll]una Giara Magica?
+379: Per prima cosa, cerca[2]Sahasrahla, rahla![3][...]  [...]  [...]
 380: Come pensavorahla, hai[2]trovato Sahasrahla!
 381: Mi dispiace, ma non sembri[2]avere abbastanza Rupie[...]
 382: Coccodè[...] oh, mamma! C-cos'è[2]successo? Sono diventata[3]umana e so persino parlare![Waitkey][Scroll]Sei tu il ragazzo che tormenta[Scroll]sempre i miei amici? Guarda[Scroll]che il gallo segnavento vede[Waitkey][Scroll]tutto. Comunque, questa forma[Scroll]umana è scomoda da morire.[Scroll]Come vorrei tornare gallina![Waitkey][Scroll]Coccodè[...]
@@ -395,4 +395,5 @@
 395: Pare che il tempo sia scaduto.[2]Torna ancora!
 396: Torna ancora![2]Ti aspetterò.
 397: Non entro nei dettagli, ma[2]ora non è un buon momento.[3]Torna più tardi. Scusa.
-398: Ih ih, grazie! Questa è una[2]medicina molto efficace. Ne do[3]solo una al giorno, ma ridà[Waitkey][Scroll]energia e Magia, e fa caricare[Scroll]più in fretta la spada.
+398: Eh eh! Grazie mille! E' una[2]medicina molto efficace. Ne[3]preparo solo una al giorno![Waitkey][Scroll]Ridà energia e Magia, e per[Scroll]un po' caricherai la spada[Scroll]più in fretta.
+399: La Pozione Vita, rossa, ridà[2]energia. La Pozione Magica,[3]verde, ridà Magia. La blu le[Waitkey][Scroll]ridà entrambe.[Scroll]La Pozione d'Oro, una al[Scroll]giorno, ridà energia e Magia[Waitkey][Scroll]e per un po' la spada si[Scroll]carica più in fretta.[Scroll]Ecco, assaggia un sorso di[Waitkey][Scroll]Pozione Vita, gratis. Eh eh!
