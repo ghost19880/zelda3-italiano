@@ -121,7 +121,7 @@
 121: Hai trovato lo Scudo[2]Specchio! Ora puoi respingere[3]anche i raggi che il vecchio[Waitkey][Scroll]scudo non fermava!
 122: Hai preso il Bastone di[2]Byrna! Basta agitarlo e un[3]anello di luce ti proteggerà.
 123: Eh?  E' chiuso a chiave![2]Se avessi la Grande Chiave,[3]forse potresti aprirlo!
-124: Non hai abbastanza Energia[2]Magica per usare l'oggetto![3]Controlla la Barra della Magia.
+124: Non hai abbastanza Energia[2]Magica per usare lo strumento![3]Controlla la Barra della Magia.
 125: Hai ricevuto i Calzari di[2]Pegaso! Tieni premuto per un[3]po' il pulsante [A] e potrai[Waitkey][Scroll]lanciarti in uno scatto!
 126: Cosa? Incredibile! Non incontro[2]una persona normale da[3]centinaia di anni![Waitkey][Scroll]Che voglia di fare due[Scroll]chiacchiere. Senti questa[...]
 127: Riguarda la statua del[2]Gargoyle in questo villaggio.[3]Dicono che da sotto si senta[Waitkey][Scroll]appena una ragazza chiedere[Scroll]aiuto. Mah, a me pare una[Scroll]storia poco credibile[...]
@@ -136,7 +136,7 @@
 136: Beh, puoi girarti e uscire[2]da dove sei entrato.[3]Buona giornata! Ciao!
 137: Vuoi continuare, eh?[2]    > Continuo[3]       Meglio smettere[Choose]
 138: --POZZO DELLA FELICITA'--[2]Getta qualche Rupia e i tuoi[3]desideri si avvereranno.[Waitkey][Scroll]Vuoi gettare delle Rupie?[Scroll]    > Ne getto un po'[Scroll]       Non mi va[Choose]
-139: Scegli un oggetto con la[2]croce direzionale e lancialo[3]con il pulsante [Y].[Item]
+139: Scegli uno strumento con la[2]croce direzionale e lancialo[3]con il pulsante [Y].[Item]
 140: Salve.  Hai perso questo?[2]    > Sì[3]       No, non è mio[Choose]
 141: Mi piacciono le persone[2]oneste. Per questo ti[3]regalerò qualcosa di meglio!
 142: Sei sicuro che non sia tuo?[2]    > Davvero, non lo è[3]       A dire il vero, sì[Choose]
@@ -397,3 +397,9 @@
 397: Non entro nei dettagli, ma[2]ora non è un buon momento.[3]Torna più tardi. Scusa.
 398: Eh eh! Grazie mille! E' una[2]medicina molto efficace. Ne[3]preparo solo una al giorno![Waitkey][Scroll]Ridà energia e Magia, e per[Scroll]un po' caricherai la spada[Scroll]più in fretta.
 399: La Pozione Vita, rossa, ridà[2]energia. La Pozione Magica,[3]verde, ridà Magia. La blu le[Waitkey][Scroll]ridà entrambe.[Scroll]La Pozione d'Oro, una al[Scroll]giorno, ridà energia e Magia[Waitkey][Scroll]e per un po' la spada si[Scroll]carica più in fretta.[Scroll]Ecco, assaggia un sorso di[Waitkey][Scroll]Pozione Vita, gratis. Eh eh!
+400: Ecco il Boomerang! Sceglilo[2]con il pulsante Start e[3]prova a usarlo![Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]e resterà sospeso in aria[Scroll]finché non lo lasci!
+401: Hai preso il Boomerang[2]Magico! Ora puoi lanciarlo[3]più veloce e più lontano.[Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]e resterà sospeso in aria[Scroll]finché non lo lasci!
+402: Hai trovato l'Arco! Ora puoi[2]tirare frecce[...] finché non[3]le finisci![Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]per caricare il tiro e la[Scroll]freccia volerà come il vento!
+403: Hai la Bacchetta del Ghiaccio![2]Un gelo pungente squarcia[3]l'aria.[Waitkey][Scroll]Attento alla Barra della Magia![Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]e ne uscirà un getto di gelo,[Scroll]anche mentre cammini!
+404: Hai la Bacchetta del Fuoco![2]Ne sgorgano fiamme scarlatte.[3]Attento alla Barra della Magia![Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]e ne uscirà un getto di[Scroll]fiamme, anche mentre cammini!
+405: Hai preso il Martello Magico![2]Pianta i pioli, bam bam! E[3]dai colpi a tutto il resto,[Waitkey][Scroll]bam bam bam![Waitkey][Scroll]Tieni premuto il pulsante [Y][Scroll]per caricare un colpo che fa[Scroll]tremare la terra! BAAAM!
