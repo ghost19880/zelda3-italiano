@@ -407,3 +407,8 @@
 407: Oh! La tua ape è identica[2]alla mia Ape d'oro![3]Mmm[...][Waitkey][Scroll]Forse non è così rara come[Scroll]credevo!
 408: Grazie! Quest'Ape d'oro[...][2]non è proprio adorabile?
 409: Grazie! Ecco a te una fata.[2]Trattala con cura!
+410: Unnh[...] [Name], proprio te[2]non volevo coinvolgere[...][3]Ti avevo detto di non uscire[Waitkey][Scroll]di casa[...][Scroll]Zelda[...] T-tu sei, per[Scroll]la principessa[...] [...]
+411: Ehi, tu! Dammi 20 Rupie e[2]ti svelo una storia che vale[3]oro.[Waitkey][Scroll]Affare fatto?[Scroll]    > Ecco le Rupie[Scroll]       Lascia stare[Choose]
+412: Eh eh, ti ringrazio! Ma sai,[2]in questo palazzo mettono[3]piede solo gli Eroi veri.
+413: Eh eh, ti ringrazio! Sai, per[2]un Eroe come te questo[3]palazzo è l'ideale.[Waitkey][Scroll]Ce la puoi fare, ne sono[Scroll]sicuro[...] ma dovrai dare[Scroll]fondo a tutte le tue forze!
+414: Eh eh[...] Lascia perdere.[2]Con chi è senza Rupie[3]non ho niente da dire.
